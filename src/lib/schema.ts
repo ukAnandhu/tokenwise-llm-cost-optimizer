@@ -1,0 +1,3 @@
+import { z } from 'zod';
+export const workloadSchema=z.object({id:z.string(),name:z.string().min(1).max(80),provider:z.enum(['OpenAI','Anthropic','Google','Mistral','DeepSeek','Groq']),model:z.string().min(1),requestsPerMonth:z.number().int().positive().max(1_000_000_000),inputTokens:z.number().int().positive().max(10_000_000),outputTokens:z.number().int().positive().max(10_000_000),taskType:z.enum(['chat','classification','summarisation','code-generation','rag','agentic']),qualityRequirement:z.enum(['frontier','balanced','cheapest']),repeatedPrefixPercentage:z.number().min(0).max(100),batchPercentage:z.number().min(0).max(100)});
+export const workloadsSchema=z.array(workloadSchema).min(1).max(20);
