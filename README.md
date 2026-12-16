@@ -3,7 +3,7 @@
 TokenWise is a free prototype for engineers and founders who want to estimate LLM API spend and explore model, caching, batching and committed-capacity savings. It supports multiple workload lines, browser-local persistence, optional AI-assisted intake, and a deterministic cost calculation path.
 
 > **Important prototype notice:** the included model catalog contains illustrative demo prices and simplified tier assumptions. It is not a verified current pricing database. Replace and cite every value before presenting this as a real savings calculator. Do not use the demo estimates for purchasing decisions.
-
+##live link == https://tokenwise-llm-cost-optimizer-beige.vercel.app/
 ## Screenshots and demo
 
 - Screenshot 1 — add a screenshot of the landing/input page here.
