@@ -7,6 +7,10 @@ TokenWise is a free prototype for engineers and founders who want to estimate LL
 ## Screenshots and demo
 
 - Screenshot 1 — add a screenshot of the landing/input page here.
+![Demo screenshot](public/imGG1.png)
+![Demo screenshot](public/imGG2.png)
+![Demo screenshot](public/imGG3.png)
+
 - Screenshot 2 — add a screenshot of the workload form here.
 - Screenshot 3 — add a screenshot of the results page here.
 - Demo video: add your recorded demo URL here.
